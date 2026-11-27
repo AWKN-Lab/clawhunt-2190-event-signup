@@ -1,0 +1,3 @@
+alembic>=1.14,<2
+pytest>=8,<9
+SQLAlchemy>=2.0,<3

@@ -1,0 +1,6 @@
+A-phase: 21 passed in 2.06s
+M1-partial-index-predicate: returncode=1 restored_sha_ok=True
+M2-checkin-signup-unique: returncode=1 restored_sha_ok=True
+M3-contact-keys-validator: returncode=1 restored_sha_ok=True
+C-phase: 21 passed in 1.40s
+MUTATION CHECK: PASS (mutants caught 3/3)
